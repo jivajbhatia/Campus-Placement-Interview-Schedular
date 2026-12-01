@@ -1,0 +1,23 @@
+====================================================================
+   CAMPUS PLACEMENT INTERVIEW SCHEDULER - SUMMARY REPORT (JAVA-P078)
+====================================================================
+
+1. COMPANY-WISE INTERVIEW MATRIX
+  Company                | Scheduled | Rescheduled | Completed | Cancelled | Selected
+  CloudPulse Labs        | 0         | 1           | 0         | 0         | 0       
+  DataOrbit AI           | 0         | 0           | 0         | 1         | 0       
+  FinEdge Analytics      | 0         | 0           | 1         | 0         | 1       
+  TechNova Systems       | 1         | 0           | 0         | 0         | 0       
+
+2. PENDING / UPCOMING INTERVIEWS
+  Int ID: 1   | Student: Aarav Sharma     (24CSE001) | Company: TechNova Systems   | Role: Software Engineer Intern | Date: 2026-12-05 09:30-10:30 | Panel: TechNova Panel A     | Status: SCHEDULED   | Outcome: PENDING 
+  Int ID: 3   | Student: Kabir Verma      (24CSE003) | Company: CloudPulse Labs    | Role: Platform Engineer Trainee | Date: 2026-12-06 14:00-15:00 | Panel: CloudPulse Ops Panel | Status: RESCHEDULED | Outcome: PENDING 
+
+3. STUDENT SELECTION SUMMARY
+  Diya Patel (24CSE002) -> FinEdge Analytics [Java Backend Developer]
+
+4. COMPLETED INTERVIEWS
+  Int ID: 2   | Student: Diya Patel       (24CSE002) | Company: FinEdge Analytics  | Role: Java Backend Developer | Date: 2026-12-05 09:30-10:30 | Panel: FinEdge Core Java Panel | Status: COMPLETED   | Outcome: SELECTED
+
+5. CANCELLED INTERVIEWS
+  Int ID: 4   | Student: Anjali Nair      (24CSE006) | Company: DataOrbit AI       | Role: Data Engineering Intern | Date: 2026-12-06 15:30-16:30 | Panel: DataOrbit AI Panel   | Status: CANCELLED   | Outcome: PENDING 
